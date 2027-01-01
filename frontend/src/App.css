@@ -17,6 +17,12 @@
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  .counter {
+    color: var(--accent);
+  }
+}
+
 .hero {
   position: relative;
 
